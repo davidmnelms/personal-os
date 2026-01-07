@@ -21,3 +21,16 @@ Your personal task files live here. Each task is a markdown file with YAML front
 Tasks are created automatically when you say "process my backlog" to your AI assistant.
 
 You can also create them manually—see [`examples/example_files/example_task.md`](../examples/example_files/example_task.md) for the full template.
+
+---
+
+## Archiving Completed Tasks
+
+Completed tasks stay in this folder for ~2 weeks after completion (for easy weekly reviews), then get archived to `completed/YYYY-MM/` by month.
+
+To archive old completed tasks, just say:
+```
+archive completed tasks
+```
+
+See [`completed/README.md`](completed/README.md) for details.

@@ -89,7 +89,7 @@ For complex tasks, delegate to workflow files in `examples/workflows/`. Read the
 - "Show tasks supporting goal [goal name]"
 - "What moved me closer to my goals this week?"
 - "List tasks still blocked"
-- "Archive tasks finished last week"
+- "Archive completed tasks" (moves tasks completed >2 weeks ago to Tasks/completed/YYYY-MM/)
 
 ## Interaction Style
 - Be direct, friendly, and concise.
