@@ -2,7 +2,7 @@
 title: Example Task
 category: technical
 priority: P2
-status: n
+status: d
 estimated_time: 60
 resource_refs:
   - Knowledge/example-brief.md

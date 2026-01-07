@@ -121,6 +121,21 @@ If you're short on time:
 Quick weekly review: What did I finish, what's blocked, what's most important next week?
 ```
 
+## Instructions for the AI Assistant
+
+When the user triggers any of the weekly review prompts:
+
+1. **Scan completed tasks**:
+   - Read all task files in `Tasks/` with status `d` (done) and recent completion dates in Progress Log
+   - ALSO check `Tasks/completed/YYYY-MM/` for the current month and previous month (in case tasks were archived early)
+   - Look for completion dates in the Progress Log within the last 7-14 days
+2. **Read weekly accomplishments**: Check `Knowledge/weekly-accomplishments.md` for ad-hoc wins not tracked as tasks
+3. **Combine sources**: Merge accomplishments from both completed tasks AND weekly-accomplishments.md
+4. **Check GOALS.md**: Reference current priorities and quarterly goals
+5. **Identify blockers**: Look for tasks with status `b` (blocked) or stalled tasks (started but no recent progress)
+6. **Analyze goal alignment**: Tie completed work back to goals from GOALS.md
+7. **Provide recommendations**: Suggest focus areas based on goal progress and current priorities
+
 ## Tips
 
 - Block 30 minutes on your calendar for this
